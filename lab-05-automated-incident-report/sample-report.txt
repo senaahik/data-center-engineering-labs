@@ -1,0 +1,12 @@
+Incident Trend Report
+Generated (UTC): 2026-12-07 02:46:07
+
+component  tickets
+---------  -------
+Disk       4      
+NIC        2      
+Memory     1      
+PSU        1      
+host_id      component  symptom      tickets  first_seen  last_seen 
+-----------  ---------  -----------  -------  ----------  ----------
+lab-host-01  Disk       Read errors  3        2026-12-01  2026-12-04
