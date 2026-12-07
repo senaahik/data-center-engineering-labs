@@ -1,0 +1,6 @@
+2026-12-05T14:04:19Z host=lab-server-01 source=ticket detail="Read job stopped after repeated I/O errors"
+2026-12-05T14:02:12Z host=lab-server-01 source=kernel hba=HBA0 port=P1 bay=4 drive=LAB-D04 event=read_timeout
+2026-12-05T14:02:25Z host=lab-server-01 source=kernel hba=HBA0 port=P2 bay=7 drive=LAB-D07 event=read_ok
+2026-12-05T14:02:04Z host=lab-server-01 source=controller hba=HBA0 port=P1 event=link_reset
+2026-12-05T14:03:11Z host=lab-server-01 source=kernel hba=HBA0 port=P1 bay=5 drive=LAB-D05 event=read_timeout
+2026-12-05T14:02:08Z host=lab-server-01 source=kernel hba=HBA0 port=P1 bay=5 drive=LAB-D05 event=read_timeout
